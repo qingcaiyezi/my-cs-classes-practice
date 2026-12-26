@@ -18,6 +18,7 @@ int main() {
   n=n-1;                                                    
   pai_2/=((2.0*n)/(2.0*n-1))*((2.0*n)/(2.0*n+1));
   n=n-1;
-  double pai = 2.0* pai_2;printf("%.71f %d\n", pai, n);
+  double pai = 2.0* pai_2;
+  printf("%.71f %d\n", pai, n);
   return 0;
 }
